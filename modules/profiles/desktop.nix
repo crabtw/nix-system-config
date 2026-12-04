@@ -9,6 +9,8 @@
   ];
 
   sops.defaultSopsFile = ./secrets/desktop.yaml;
+  sops.age.sshKeyPaths = [ "/etc/ssh/ssh_host_ed25519_key" ];
+  sops.age.keyFile = "/var/lib/sops-nix/key.txt";
 
   environment.systemPackages = with pkgs; [
     alsa-utils
