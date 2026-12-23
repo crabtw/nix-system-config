@@ -6,7 +6,7 @@
 
 let
 
-  version = "0.2.1";
+  version = "0.2.2";
 
 in
 stdenv.mkDerivation {
@@ -15,7 +15,7 @@ stdenv.mkDerivation {
 
   src = fetchurl {
     url = "https://github.com/crabtw/wawabook/releases/download/v${version}/wawabook-v${version}-x86_64-unknown-linux-musl.tar.zst";
-    hash = "sha256-iB3x05vqJ5ZS5ZamNDwtObWlPgvkHEw0Qv18r0V4Tcc=";
+    hash = "sha256-VBe/o584EBBNpr6Lobb+rjhF0TwA/k7LazIUOmz5uj0=";
   };
 
   nativeBuildInputs = [ zstd ];
